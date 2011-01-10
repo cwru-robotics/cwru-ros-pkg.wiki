@@ -1,1 +1,1 @@
-Welcome to the cwru-ros-pkg wiki!
+Setup directions for EECS 376/476: [[CWRU Setup]]
