@@ -13,6 +13,6 @@ To setup the CWRU specific repositories, do the following:
 # Source your updated .bashrc
 @source ~/.bashrc@
 # Clone cwru-robotics/cwru-ros-pkg to that directory (see the home pages for the repository for the exact URL)
-@cd ~/code/dev_stacks
-git clone git://github.com/cwru-robotics/cwru-ros-pkg.git@
+@cd ~/code/dev_stacks@
+@git clone git://github.com/cwru-robotics/cwru-ros-pkg.git@
 # Do @rosmake --rosdep-install cwru_semi_stable@ to build all of our packages.
