@@ -2,7 +2,9 @@ Install ROS according to the directions on [[http://www.ros.org/wiki/ROS/Install
 
 @sudo sh -c 'echo "deb http://mobilerobots.case.edu/mirror/code.ros.org/packages/ros/ubuntu/ lucid main" > /etc/apt/sources.list.d/ros-latest.list'@
 
-Install the package "sudo apt-get install ros-cturtle-base" to get the base system.
+Install the package "sudo apt-get install ros-cturtle-base" to get the base system and then follow the directions on the installation pages for setting up your .bashrc properly.
+
+At this point, you have enough ROS installed to run through the tutorials available at [[http://www.ros.org/wiki/ROS/Tutorials]]. While running through them, you may also want to print or otherwise keep handy this [[ROS cheatsheet | http://www.ros.org/wiki/Documentation?action=AttachFile&do=get&target=ROScheatsheet.pdf]].
 
 In order to run Stage (the simulator), you'll also have to setup your STAGEPATH environment variable. 
 To do this, add the following to your .bashrc directly after the @source blah/blah/setup.sh@ that the ROS install directions have you do:
