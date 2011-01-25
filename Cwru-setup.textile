@@ -7,7 +7,7 @@ Install the package "sudo apt-get install ros-cturtle-base" to get the base syst
 At this point, you have enough ROS installed to run through the tutorials available at [[http://www.ros.org/wiki/ROS/Tutorials]]. While running through them, you may also want to print or otherwise keep handy this [[ROS cheatsheet | http://www.ros.org/wiki/Documentation?action=AttachFile&do=get&target=ROScheatsheet.pdf]].
 
 In order to run Stage (the simulator), you'll also have to setup your STAGEPATH environment variable. 
-To do this, add the following to your .bashrc directly after the @source blah/blah/setup.sh@ that the ROS install directions have you do:
+To do this, add the following to your .bashrc directly after the @source blah/blah/setup.bash@ that the ROS install directions have you do:
 @export STAGEPATH=`rospack find stage`/share/stage@
 
 To setup the CWRU specific repositories, do the following:
