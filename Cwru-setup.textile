@@ -1,6 +1,6 @@
 Install ROS according to the directions on [[http://www.ros.org/wiki/ROS/Installation]] for CTurtle on your OS . If using Ubuntu, make sure to select the CWRU mirror. For example, on 10.04 Lucid:
 
-@sudo sh -c 'echo "deb http://mobilerobots.case.edu/mirror/code.ros.org/packages/ros/ubuntu/ lucid main" > /etc/apt/sources.list.d/ros-latest.list'@
+@sudo sh -c 'echo "deb http://mobilerobots.case.edu/mirror/packages.ros.org/packages/ros/ubuntu/ lucid main" > /etc/apt/sources.list.d/ros-latest.list'@
 
 Install the package "sudo apt-get install ros-cturtle-base" to get the base system and then follow the directions on the installation pages for setting up your .bashrc properly.
 
