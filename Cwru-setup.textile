@@ -3,7 +3,7 @@
 Install ROS according to the directions on [[http://www.ros.org/wiki/electric/Installation/Ubuntu]], but in step 1.2, use the CWRU mirror instead of the ROS.org server. For example for Ubuntu Lucid, use:
 *If you're using Fuerte, don't install the above distro of ROS*
 
-@sudo sh -c 'echo "deb http://mobilerobots.case.edu/mirror/packages.ros.org/ros/ubuntu/ lucid main" > /etc/apt/sources.list.d/ros-latest.list'@
+<pre><code>sudo sh -c 'echo "deb http://mobilerobots.case.edu/mirror/packages.ros.org/ros/ubuntu/ lucid main" > /etc/apt/sources.list.d/ros-latest.list'</code></pre>
 
 At this point, you have enough ROS installed to run through the tutorials available at [[http://www.ros.org/wiki/ROS/Tutorials]]. While running through them, you may also want to print or otherwise keep handy this [[ROS cheatsheet | http://www.ros.org/wiki/Documentation?action=AttachFile&do=get&target=ROScheatsheet.pdf]].
 
