@@ -8,7 +8,7 @@ Install ROS according to the directions on [[http://www.ros.org/wiki/electric/In
 At this point, you have enough ROS installed to run through the tutorials available at [[http://www.ros.org/wiki/ROS/Tutorials]]. While running through them, you may also want to print or otherwise keep handy this [[ROS cheatsheet | http://www.ros.org/wiki/Documentation?action=AttachFile&do=get&target=ROScheatsheet.pdf]].
 
 If you're trying to use ROS Fuerte, you should install the following packages at once.  Don't install electric.
-<pre><code>sudo apt-get -y install ros-fuerte-desktop-full ros-fuerte-laser-drivers ros-fuerte-joystick-drivers ros-fuerte-camera-drivers ros-fuerte-audio-common ros-fuerte-arm-navigation ros-fuerte-arm-navigation-experimental python-setuptools python-pip ros-fuerte-octomap ros-fuerte-octomap-ros ros-fuerte-octomap-msgs ros-fuerte-object-manipulation</code></pre>
+<pre><code>sudo apt-get -y install ros-fuerte-desktop-full ros-fuerte-laser-drivers ros-fuerte-joystick-drivers ros-fuerte-camera-drivers ros-fuerte-audio-common ros-fuerte-arm-navigation ros-fuerte-arm-navigation-experimental python-setuptools python-pip ros-fuerte-octomap ros-fuerte-octomap-ros ros-fuerte-octomap-msgs ros-fuerte-object-manipulation ros-fuerte-navigation</code></pre>
 
 To setup the CWRU specific repositories, do the following:
 
